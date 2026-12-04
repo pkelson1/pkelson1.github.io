@@ -89,6 +89,63 @@
         @media (max-width: 1100px) {
             .embed-row { flex-direction: column; align-items: center; }
         }
+
+        .social-link-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    min-height: 460px;
+    padding: 32px 28px;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: var(--charcoal);
+    background: #ffffff;
+    border: 1px solid #e2e2e2;
+    border-radius: 4px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.social-link-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--forest-green);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.social-platform {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--forest-green);
+}
+
+.social-link-card h3 {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    font-size: 1.5rem;
+    line-height: 1.25;
+    color: var(--charcoal);
+}
+
+.social-link-card p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: #555;
+}
+
+.social-cta {
+    margin-top: 8px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--forest-green);
+}
     </style>
 </head>
 <body>
@@ -123,8 +180,14 @@
 
     <!-- New CCC Row 3 (FB #3) + Kept Existing #1, #2 -->
     <div class="embed-row">
-       <div class="embed-card"><iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1392924872573484%2F&show_text=false&width=269&t=0" width="269" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe></div>
-        <div class="embed-card"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DQexoALjSo7/" data-instgrm-version="14"></blockquote></div>
+      <div class="embed-card">
+    <a href="https://www.facebook.com/reel/1392924872573484" target="_blank" rel="noopener noreferrer" class="social-link-card">
+        <span class="social-platform">Facebook Reel</span>
+        <h3>Central Community College</h3>
+        <p>Facebook restricts external playback for this reel. Open it directly on Facebook to watch.</p>
+        <span class="social-cta">Watch on Facebook →</span>
+    </a>
+</div>        <div class="embed-card"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DQexoALjSo7/" data-instgrm-version="14"></blockquote></div>
         <div class="embed-card"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DVr-DOXjO24/" data-instgrm-version="14"></blockquote></div>
     </div>
 
